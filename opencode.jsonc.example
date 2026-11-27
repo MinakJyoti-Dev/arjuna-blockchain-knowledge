@@ -1,0 +1,15 @@
+{
+  // Exemplo de configuração OpenCode para o Knowledge Core via MCP
+  "mcp": {
+    "arjuna-knowledge": {
+      "type": "local",
+      "command": [
+        "node",
+        "C:/Users/Viminak/OpenBot/Shared/ARJUNA_BLOCKCHAIN_KNOWLEDGE/mcp/src/index.js"
+      ],
+      "env": {
+        "ARJUNA_KNOWLEDGE_ROOT": "C:/Users/Viminak/OpenBot/Shared/ARJUNA_BLOCKCHAIN_KNOWLEDGE"
+      }
+    }
+  }
+}
