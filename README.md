@@ -4,6 +4,14 @@ Knowledge Core universal para inteligências artificiais. Um único repertório 
 
 ![Arquitetura do Knowledge Core](docs/architecture.svg)
 
+```mermaid
+flowchart TD
+    A["Agent Interface: OpenCode, modelos locais, clientes MCP"] --> B["MCP Server via stdio: cinco ferramentas"]
+    B --> C["Knowledge Retrieval: embeddings locais e similaridade de cosseno"]
+    C --> D["Knowledge Core: Markdown versionado"]
+    D -.-> E["Skills Engine: Bitcoin, build e testes, auditoria"]
+```
+
 ## Finalidade
 
 Agentes de IA diferentes costumam começar do zero e responder com premissas diferentes. Este projeto centraliza o conhecimento-base em arquivos Markdown legíveis e versionados, e oferece um servidor MCP para que qualquer agente consulte o mesmo conteúdo, com busca semântica local — sem chave de API e sem enviar dados para serviços externos.
